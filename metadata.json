@@ -1,0 +1,7 @@
+{
+  "name": "Jean - Alexis Bousquet's AI Assistant",
+  "description": "An interactive voice-enabled personal assistant representing Alexis Bousquet, capable of discussing his CV and experiences in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
